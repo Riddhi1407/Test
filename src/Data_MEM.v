@@ -23,8 +23,8 @@ always @(posedge clk or negedge rst_n)
                     Data_Mem[i] <= 32'h00000000;
                 end
             else
-                if (WE1 == 1'b1)
-                    && (Data_Address[4:2] <=3'd4))
+                if (WE1 == 1'b1) 
+                    && (Data_Address[4:2] <= 3'd4))
                 begin
                     Data_Mem[DataIndx] <= WD1;
                 end
